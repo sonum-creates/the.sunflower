@@ -1,15 +1,4 @@
 <!DOCTYPE html>
-<html>
-<head>
-<title>The Sunflower</title>
-</head>
-
-<body>
-
-<h1>🌻 THE SUNFLOWER</h1>
-
-</body>
-</html>
 <html lang="en">
 
 <head>
@@ -21,9 +10,15 @@
 
 <style>
 
-body{
+*{
 margin:0;
-font-family:Arial,sans-serif;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+
+body{
 background:#fff;
 }
 
@@ -31,69 +26,258 @@ background:#fff;
 /* Header */
 
 header{
-  
-background:#f7c948;
+
+background:#ffd54f;
 padding:20px;
-text-align:center;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
 }
 
 
 .logo{
-font-size:35px;
+
+font-size:28px;
 font-weight:bold;
+
 }
 
 
-.search input{
-width:70%;
+.search{
+
+width:40%;
 padding:12px;
-border-radius:25px;
+border-radius:20px;
 border:none;
+
 }
 
 
-/* Menu */
+.cart{
 
-nav{
+font-size:20px;
+
+}
+
+
+
+/* Categories */
+
+.categories{
+
 display:flex;
-gap:18px;
+gap:15px;
+padding:20px;
 justify-content:center;
 flex-wrap:wrap;
-padding:15px;
-box-shadow:0 2px 5px #ddd;
+
 }
 
 
-nav a{
+.categories a{
+
 text-decoration:none;
-color:#333;
-font-weight:bold;
+color:black;
+background:#ffe082;
+padding:12px 20px;
+border-radius:25px;
+
 }
 
 
-/* Banner */
 
-.banner{
-height:300px;
-background:linear-gradient(135deg,#fff0a8,#fff);
-display:flex;
-align-items:center;
-justify-content:center;
+/* Products */
+
+.products{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:30px;
+
+}
+
+
+.card{
+
+border:1px solid #ddd;
+border-radius:15px;
+padding:15px;
 text-align:center;
+
 }
 
 
-.banner h1{
-font-size:45px;
+.card img{
+
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+
+}
+
+
+.card h3{
+
+margin:10px;
+
 }
 
 
 button{
-background:#f7c948;
+
+background:#ffd54f;
 border:none;
-padding:12px 25px;
-border-radius:25px;
+padding:10px 20px;
+border-radius:20px;
 cursor:pointer;
-font-weight:bold;
+
 }
-  
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🌻 THE SUNFLOWER
+</div>
+
+
+<input class="search" placeholder="Search products...">
+
+
+<div class="cart">
+🛒 Cart
+</div>
+
+
+</header>
+
+
+
+<div class="categories">
+
+<a href="products/dresses.html">Dresses</a>
+
+<a href="products/bags.html">Bags</a>
+
+<a href="products/beauty.html">Beauty</a>
+
+<a href="products/jewellery.html">Jewellery</a>
+
+<a href="products/footwear.html">Footwear</a>
+
+<a href="products/sarees.html">Sarees</a>
+
+
+</div>
+
+
+
+
+<div class="products">
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f">
+
+<h3>Designer Dress</h3>
+
+<p>$19.99</p>
+
+<button>Add Cart</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3">
+
+<h3>Hand Bag</h3>
+
+<p>$14.99</p>
+
+<button>Add Cart</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338">
+
+<h3>Jewellery Set</h3>
+
+<p>$9.99</p>
+
+<button>Add Cart</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+
+<h3>Fashion Shoes</h3>
+
+<p>$12.99</p>
+
+<button>Add Cart</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c">
+
+<h3>Beautiful Saree</h3>
+
+<p>$24.99</p>
+
+<button>Add Cart</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+
+<h3>Beauty Products</h3>
+
+<p>$8.99</p>
+
+<button>Add Cart</button>
+
+</div>
+
+
+</div>
+
+
+
+</body>
+
+</html>
